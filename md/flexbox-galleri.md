@@ -12,6 +12,6 @@ Justify-content används för att styra hur barnen ska placeras horisontellt med
 1. Varför flyttar align-self åt sidan här?
 - För att align-self på ett barn element vars förelder har flex-direction:column så kommer align-self att styra hur barnet ska placeras horisontellt istället för vertikalt.
 
-#### Credits: 
+#### Upphovsrätter: 
 [Card](https://uiverse.io/EmmaxPlay/curvy-stingray-36)
 

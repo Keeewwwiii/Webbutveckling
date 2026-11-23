@@ -1,0 +1,187 @@
+@import url('https://fonts.googleapis.com/css2?family=Syncopate:wght@700&display=swap');
+:root{
+    --main-color: rgb(255,0,0);
+}
+
+*{
+    margin: 0;
+    padding: 0;
+    font-family: "Syncopate", sans-serif;
+    font-weight: 700;
+    
+}
+body, main{
+    
+    background-color: var(--main-color);
+   
+
+   height: 100vh;
+   width: 100%;
+
+}
+footer{
+    background-color: black;
+    color: var(--main-color);
+    min-height: 100px;
+    display: flex;
+    align-items: center;
+    place-content: center;
+    font-size: 1.4rem;
+    letter-spacing: -3px;
+}
+footer>span{
+    margin-right: 5px;
+    font-family:  sans-serif;
+    
+}
+footer::selection{
+    background-color: var(--main-color);
+    color: white;
+}
+
+
+.top-overlay{
+    pointer-events: none;
+    position: absolute;
+    height: 100vh;
+    width: 100%;
+    display: flex;
+    place-content: center;
+    flex-direction: column;
+    
+    align-items: center;
+}
+
+.actions{
+    pointer-events: all;
+    margin-top: 20px;
+    
+    display: flex;
+    gap: 15px;
+}
+.actions>.action-link{
+    text-decoration: none;
+    border: var(--main-color) 5px solid;
+    outline: black 3px solid;
+    display: flex;
+    background-color: var(--main-color);
+    transition: .2s all;
+
+}
+
+.actions> .action-link> img {
+    height: 25px;
+    transition: .2s all;
+
+    
+    
+}
+
+.actions> .action-link:hover> img {
+    
+    filter: brightness(0) invert(1);
+   
+   
+}
+.actions>.action-link:hover{
+    outline: white 3px solid;
+    scale: 1.05;
+
+}
+
+
+.bold-button{
+    margin-top: 75px;
+   
+    color: var(--main-color);
+    border: 5px var(--main-color) solid;
+    outline: black 3px solid;
+    background-color: black;
+    pointer-events: all;
+    font-size: 1.4rem;
+    transition: .2s;
+    padding: 20px 40px;
+}
+.top-overlay>button:hover{
+    cursor:pointer;
+    color: var(--main-color);
+    border: 5px var(--main-color) solid;
+    outline: white 3px solid;
+    background-color: white;
+
+    
+}
+
+
+.grid {
+    min-height: 100vh;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows: 1fr 1fr;
+}
+
+.catagory-card {
+   height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    transition: background-color .5s;
+}
+.catagory-card p {
+    color: white;
+    opacity: 0;
+    user-select: none;
+    transition: .4s;
+}
+.catagory-active{
+    padding: 30px;
+    cursor:pointer;
+}
+
+.catagory-card:nth-child(1), .catagory-card:nth-child(2) {
+    justify-content: flex-start;
+}
+
+
+.catagory-card:nth-child(3), .catagory-card:nth-child(4) {
+   
+    justify-content: end;
+    
+}
+
+.catagory-card:nth-child(2),.catagory-card:nth-child(4) {
+   
+    align-items: flex-end;
+    text-align: right;
+}
+
+
+
+.catagory-title {
+    font-size: 8rem;
+    letter-spacing: -15px;
+    transition: .4s;
+}
+
+.catagory-card p {
+    font-size: 12px;
+    letter-spacing: normal;
+    max-width: 400px;
+
+}
+
+
+
+
+
+
+.catagory-card:has(.catagory-active:hover) {
+    background-color: black;
+    color: white;
+
+    
+}
+.catagory-card:has(.catagory-active:hover) p {
+    user-select: all;
+    opacity: 1;
+}

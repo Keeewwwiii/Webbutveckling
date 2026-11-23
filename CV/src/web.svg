@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="24" height="24" viewBox="0 0 24 24">
+  <title>web.svg</title>
+  <g id="Layer_1" data-name="Layer 1">
+    <path d="M2.346 12 C2.346 6.668 6.668 2.346 12 2.346 C17.332 2.346 21.654 6.668 21.654 12 C21.654 17.332 17.332 21.654 12 21.654 C6.668 21.654 2.346 17.332 2.346 12 Z" fill="none" stroke="#000000" stroke-width="2" stroke-miterlimit="10"/>
+    <path d="M7.63 12 C7.63 6.668 9.587 2.346 12 2.346 C14.413 2.346 16.37 6.668 16.37 12 C16.37 17.332 14.413 21.654 12 21.654 C9.587 21.654 7.63 17.332 7.63 12 Z" fill="none" stroke="#000000" stroke-width="2" stroke-miterlimit="10"/>
+    <path d="M2.346 12 C2.346 12 6.76 14.05 12 14.05 C17.193 14.05 21.654 12 21.654 12" fill="none" stroke="#000000" stroke-width="2" stroke-miterlimit="10"/>
+  </g>
+</svg>
