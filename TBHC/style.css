@@ -1,30 +1,74 @@
-@import url('https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,100..900;1,100..900&display=swap');
 @font-face {
     font-family: "Tranquility Base Hotel & Casino";
     src: url("src/tranquility-base-hotel-casino.otf");
+}
+@font-face {
+    font-family: "Vox Light";
+    src: url("src/Vox-Light-Exfont4ffe.otf");
 }
 
 :root{
     --background: #130f0b;
     --highlight-background: #1c1610; 
     --title-color:#d8caa1;
+    --accent-color: #D9AB5C;
 
     --color1: #ddb950;
     --color2: #e39338;
     --color3: #ea6c1c;
+
+    --title-font: "Tranquility Base Hotel & Casino", "Vox Light", -system-ui, sans-serif;
+    --text-font : "Vox Light", -system-ui,  sans-serif;
+
+    /*Utopia*/
+    --step--2: clamp(0.7813rem, 0.7736rem + 0.0341vw, 0.8rem);
+    --step--1: clamp(0.9375rem, 0.9119rem + 0.1136vw, 1rem);
+    --step-0: clamp(1.125rem, 1.0739rem + 0.2273vw, 1.25rem);
+    --step-1: clamp(1.35rem, 1.2631rem + 0.3864vw, 1.5625rem);
+    --step-2: clamp(1.62rem, 1.4837rem + 0.6057vw, 1.9531rem);
+    --step-3: clamp(1.944rem, 1.7405rem + 0.9044vw, 2.4414rem);
+    --step-4: clamp(2.3328rem, 2.0387rem + 1.3072vw, 3.0518rem);
+    --step-5: clamp(2.7994rem, 2.384rem + 1.8461vw, 3.8147rem);
+    
+    --space-3xs: clamp(0.3125rem, 0.3125rem + 0vw, 0.3125rem);
+    --space-2xs: clamp(0.5625rem, 0.5369rem + 0.1136vw, 0.625rem);
+    --space-xs: clamp(0.875rem, 0.8494rem + 0.1136vw, 0.9375rem);
+    --space-s: clamp(1.125rem, 1.0739rem + 0.2273vw, 1.25rem);
+    --space-m: clamp(1.6875rem, 1.6108rem + 0.3409vw, 1.875rem);
+    --space-l: clamp(2.25rem, 2.1477rem + 0.4545vw, 2.5rem);
+    --space-xl: clamp(3.375rem, 3.2216rem + 0.6818vw, 3.75rem);
+    --space-2xl: clamp(4.5rem, 4.2955rem + 0.9091vw, 5rem);
+    --space-3xl: clamp(6.75rem, 6.4432rem + 1.3636vw, 7.5rem);
+    
+    /* One-up pairs */
+    --space-3xs-2xs: clamp(0.3125rem, 0.1847rem + 0.5682vw, 0.625rem);
+    --space-2xs-xs: clamp(0.5625rem, 0.4091rem + 0.6818vw, 0.9375rem);
+    --space-xs-s: clamp(0.875rem, 0.7216rem + 0.6818vw, 1.25rem);
+    --space-s-m: clamp(1.125rem, 0.8182rem + 1.3636vw, 1.875rem);
+    --space-m-l: clamp(1.6875rem, 1.3551rem + 1.4773vw, 2.5rem);
+    --space-l-xl: clamp(2.25rem, 1.6364rem + 2.7273vw, 3.75rem);
+    --space-xl-2xl: clamp(3.375rem, 2.7102rem + 2.9545vw, 5rem);
+    --space-2xl-3xl: clamp(4.5rem, 3.2727rem + 5.4545vw, 7.5rem);
+    
+    /* Custom pairs */
+    --space-s-l: clamp(1.125rem, 0.5625rem + 2.5vw, 2.5rem);
+    
+
 }
 
 *{
     margin: 0;
     padding: 0;
 }
+html{
+    background-image: radial-gradient(var(--highlight-background), var(--background));
+
+}
 body {
-    background: var(--background);
-    /*background-image: radial-gradient(var(--highlight-background), var(--background));*/
     min-height: 100vh;
     position: relative;
     overflow-x: hidden;
-    font-family: "Noto Serif", 'Times New Roman', Times, serif;
+    font-family: var(--text-font);
     
 }
   
@@ -41,9 +85,14 @@ body::after {
   
     background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 250 250' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noise'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noise)' opacity='.5'/%3E%3C/svg%3E");
 }
-.tbhc-title, tbhc-title{
+.tbhc-title{
     font-family: "Tranquility Base Hotel & Casino", system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue',sans-serif;
     color: var(--title-color);
+}
+/*Page Global*/
+.section-heading{
+    color: var(--accent-color);
+    font-family: var(--title-font);
 }
 
 .page{
@@ -96,39 +145,52 @@ body::after {
     color: var(--title-color);
 }
 
-
-
-/*about*/
-.about{
-    background-color: var(--color1);
+/*Page reviews*/
+.review-container{
+    border: 3px solid var(--accent-color  );
+    display:  flex;
+    flex-direction: column;
+    padding: var(--space-m);
+    color: var(--accent-color);
 }
 
-.about-fact-list{
-    list-style: none;
-    padding: 20px;
+.review-container .review-vbox{
+    display: flex;
+    margin-bottom: var(--space-s);
+
+}
+.review-container .review-hbox{
+    display: flex;
+
+    flex-direction: column;
+    justify-content: space-around;
+}
+.review-container .review-hbox h4{
+    font-size: var(--step-2);
+}
+.review-container .review-hbox span{
+    font-size: var(--step--1);
 }
 
-.about-fact-list{
-    background-color: var(--color2);
+
+.review-vbox img{
+    margin-right: 10px;
+    max-height:50px;
+    border: 1px solid var(--accent-color);
+    border-radius: 50%;
+}
+.review-container p{
+    font-size: var(--step-0);
+}
+.review-container .review-stars{
+    min-height: 50px;
 }
 
-/*Education*/
-.education{
-    background-color: var(--color2);
-}
-/*exp*/
-.experience{
-    background-color: var(--color3);
-}
 
-.overlay-layer{
-    pointer-events: none;
-    top: 0;
-    height: 100vh;
-    width: 100%;
-    position: absolute;
-    overflow: hidden;
-}
+
+
+
+
 .paralax-image{
    
     height: 35vw;
