@@ -1,7 +1,5 @@
-@font-face {
-    font-family: "Tranquility Base Hotel & Casino";
-    src: url("src/tranquility-base-hotel-casino.otf");
-}
+@import url('https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400..900;1,6..96,400..900&display=swap');
+
 @font-face {
     font-family: "Vox Light";
     src: url("src/Vox-Light-Exfont4ffe.otf");
@@ -18,18 +16,19 @@
     --color3: #ea6c1c;
 
     --title-font: "Tranquility Base Hotel & Casino", "Vox Light", -system-ui, sans-serif;
-    --text-font : "Vox Light", -system-ui,  sans-serif;
+    --text-font : "Bodoni Moda", -system-ui,  sans-serif;
 
     /*Utopia*/
-    --step--2: clamp(0.7813rem, 0.7736rem + 0.0341vw, 0.8rem);
-    --step--1: clamp(0.9375rem, 0.9119rem + 0.1136vw, 1rem);
-    --step-0: clamp(1.125rem, 1.0739rem + 0.2273vw, 1.25rem);
-    --step-1: clamp(1.35rem, 1.2631rem + 0.3864vw, 1.5625rem);
-    --step-2: clamp(1.62rem, 1.4837rem + 0.6057vw, 1.9531rem);
-    --step-3: clamp(1.944rem, 1.7405rem + 0.9044vw, 2.4414rem);
-    --step-4: clamp(2.3328rem, 2.0387rem + 1.3072vw, 3.0518rem);
-    --step-5: clamp(2.7994rem, 2.384rem + 1.8461vw, 3.8147rem);
-    
+    --step--2: clamp(0.5208rem, 0.4394rem + 0.3621vw, 0.72rem);
+    --step--1: clamp(0.625rem, 0.5125rem + 0.5vw, 0.9rem);
+    --step-0: clamp(0.75rem, 0.5966rem + 0.6818vw, 1.125rem);
+    --step-1: clamp(0.9rem, 0.6929rem + 0.9205vw, 1.4063rem);
+    --step-2: clamp(1.08rem, 0.8027rem + 1.2324vw, 1.7578rem);
+    --step-3: clamp(1.296rem, 0.9273rem + 1.6387vw, 2.1973rem);
+    --step-4: clamp(1.5552rem, 1.0678rem + 2.1661vw, 2.7466rem);
+    --step-5: clamp(1.8662rem, 1.2252rem + 2.8491vw, 3.4332rem);
+
+
     --space-3xs: clamp(0.3125rem, 0.3125rem + 0vw, 0.3125rem);
     --space-2xs: clamp(0.5625rem, 0.5369rem + 0.1136vw, 0.625rem);
     --space-xs: clamp(0.875rem, 0.8494rem + 0.1136vw, 0.9375rem);
@@ -60,16 +59,15 @@
     margin: 0;
     padding: 0;
 }
-html{
-    background-image: radial-gradient(var(--highlight-background), var(--background));
 
-}
 body {
-    min-height: 100vh;
+    min-height: 300dvh;
     position: relative;
     overflow-x: hidden;
     font-family: var(--text-font);
-    
+    color: var(--accent-color);
+    background-image: radial-gradient(var(--highlight-background), var(--background));
+
 }
   
 main{
@@ -83,139 +81,133 @@ body::after {
     pointer-events: none;
     opacity: 0.05;
   
-    background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 250 250' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noise'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noise)' opacity='.5'/%3E%3C/svg%3E");
+    background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 1000 1000' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noise'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noise)' opacity='.5'/%3E%3C/svg%3E");
 }
-.tbhc-title{
-    font-family: "Tranquility Base Hotel & Casino", system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue',sans-serif;
-    color: var(--title-color);
+/*Globals*/
+.line{
+    height: 1px;
+    width: 100%;
+    background-color: var(--accent-color);
 }
-/*Page Global*/
-.section-heading{
-    color: var(--accent-color);
-    font-family: var(--title-font);
-}
-
 .page{
-    height: 100vh;
-    width: 100%;
+    padding: 20px;
+    padding-left: var(--space-2xl);
 }
-
-
-.wrapper {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 2rem;
-    padding: 30px;
-}
-
-.page-side-nav {
-    flex-grow: 1;
-    flex-basis: 250px;
-    
-}
-
-.page-main-content {
-    flex-grow: 999;
-    flex-basis: 0;
-    min-width: 50%;
-   
-}
-/*main page*/
-
-.main-page{
-    width: 100%;
-    height: 100%;
+.page-title{
     display: flex;
     align-items: center;
-    place-content: center;
-    flex-direction: column;
+    gap: 20px;
 }
-.main-page h1{
-    font-size: 2.5rem;
-}
-.main-page h2{
-    font-size: 1.2rem;
-   
-
+.page-title img{
+    height: 20px;
 }
 
-
-.main-page a{
-    text-decoration: none;
-    color: var(--title-color);
+.section-list{
+    list-style: none;
 }
+.section-list img{
+    max-height: 16px;
 
-/*Page reviews*/
-.review-container{
-    border: 3px solid var(--accent-color  );
-    display:  flex;
-    flex-direction: column;
-    padding: var(--space-m);
-    color: var(--accent-color);
 }
-
-.review-container .review-vbox{
+/*Header*/
+header{
+    position: sticky;
+    top: 0;
+  
+    opacity: 0.6;
+    padding: 30px;
+}
+header>nav{
     display: flex;
-    margin-bottom: var(--space-s);
-
+    align-items: center;
 }
-.review-container .review-hbox{
+header .logo{
+    text-align: center;
+    min-width: 140px;
+}
+header .logo h4{
+    font-weight: 600;
+}
+header .logo h5{
+
+    font-weight: 100;
+}
+header ul{
     display: flex;
-
-    flex-direction: column;
-    justify-content: space-around;
-}
-.review-container .review-hbox h4{
-    font-size: var(--step-2);
-}
-.review-container .review-hbox span{
-    font-size: var(--step--1);
-}
-
-
-.review-vbox img{
-    margin-right: 10px;
-    max-height:50px;
-    border: 1px solid var(--accent-color);
-    border-radius: 50%;
-}
-.review-container p{
-    font-size: var(--step-0);
-}
-.review-container .review-stars{
-    min-height: 50px;
-}
-
-
-
-
-
-
-.paralax-image{
-   
-    height: 35vw;
-    width: 35vw;
-    position: absolute;
-    bottom: 0;
-    right: 0;
-}
-.paralax-image>img{
-    position: absolute;
+    align-items: center;
+    list-style: none;
+    gap: 30px;
+    margin-left: var(--space-2xl);
+    
     width: 100%;
 }
+header a{
+    color: var(--accent-color);
+    text-decoration: none;
+    font-size: var(--step--1);
+    font-weight: 100;
 
-
-
-
-#pi-1{
-    transform: translate(2vw, 1vw);
-}
-#pi-2{
-    transform: translate(4vw, 2vw);
-}
-#pi-3{
-    transform: translate(6vw, 3vw);
 }
 
 
+/*main*/
 
+.main{
+    min-height: 500px;
+    display: flex;
+    align-items: center;
+}
+.main .main-text-section{
+    max-width: 400px;
+    flex: 1;
+}
+.main .main-text-section h1{
+    font-size: 8rem;
+    font-weight: 100;
+    line-height: 7rem;
+    letter-spacing: 30px;
+}
+
+.main .main-text-section h2{
+    font-size: 2rem;
+    font-weight: 100;
+    letter-spacing: 20px;
+
+  
+
+}
+/*about*/
+.about-me p{
+    max-width: 60ch;
+}
+
+/*exp*/
+.exp-wrapper{
+    display: flex;
+    flex-wrap: wrap;
+
+}
+.exp-left{
+    max-width: 50ch;
+}
+.exp-right{
+    flex: 1;
+    min-width: 150px;
+    height: 100%;
+    display: flex;
+  
+}
+.exp-right ul{
+    flex: 1;
+    display: flex;
+   
+    flex-direction: column;
+    
+}
+.exp-right li{
+    flex: 1;
+    display: flex;
+    align-items: center;
+    margin-left: 30%;
+    padding-bottom: var(--space-s);
+}
