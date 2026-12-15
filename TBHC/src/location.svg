@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 16 16">
+  <defs>
+    <style>
+      .cls-1{fill:#ffffff}
+      .cls-2{fill:none;stroke:#d9ab5c;stroke-miterlimit:10}
+      .cls-3{fill:#d9ab5c;stroke:#d9ab5c;stroke-width:0.7;stroke-miterlimit:10}
+    </style>
+  </defs>
+  <title>Location</title>
+  <g id="Layer_1" data-name="Layer 1">
+    <path d="M5.835 5.672" class="cls-1"/>
+    <path d="M8 14.128 L11.037 6.152 L11.037 3.298 L9.201 2.132 L6.799 2.132 L4.963 3.298 L4.963 6.152 L8 14.128 L8 14.317" class="cls-2"/>
+    <path d="M8 3.9 L9.263 5.163 L8 6.425 L6.737 5.163 Z" class="cls-3"/>
+  </g>
+</svg>

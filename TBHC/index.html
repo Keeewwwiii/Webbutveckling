@@ -1,11 +1,16 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Mark</title>
     <link rel="stylesheet" href="style.css">
 </head>
+
+<!-- Module imports-->
+<script src="modules/anime.js"></script>
+
 <body>
     <header>
         <nav class="topbar">
@@ -16,33 +21,103 @@
             </div>
 
             <ul class="topbar-links">
+
                 <li><a href="#experience">EXPERIENCE</a></li>
                 <li><a href="#skills">SKILLS</a></li>
+
                 <li><a href="#contact">CONTACT</a></li>
-                <div class="line"></div>
             </ul>
+            <div class="line"></div>
         </nav>
     </header>
+    
+    
     <main>
         <section class="page main">
             <div class="main-text-section">
                 <h1>MARK</h1>
                 <h2>RECEPTIONIST</h2>
                 <div class="line"></div>
-                <p>Your first impression,<br> our<i>lasting</i> experience</p>
+                <h3>Your first <a href="https://genius.com/Arctic-monkeys-hello-you-lyrics">Hello You</a>,<br> our
+                    <i>lasting</i> <a href="https://genius.com/The-last-shadow-puppets-sweet-dreams-tn-lyrics">Sweet
+                        Dream</a>.</h3>
+            </div>
+            <div class="main-image">
+                <img src="src/hero.png" alt="Mark Hero">
             </div>
         </section>
-        <section class="page about-me">
-            <div class="page-title">
-                <img src="src/star.svg" alt="star-flare">
-                <h2>ABOUT ME</h2>
-            </div>
-            <p>
-                Lorem ipsum dolor sit, amet consectetur adipisicing elit. Beatae tempore unde saepe, eos nihil itaque veritatis corrupti harum? <br><br>Ullam assumenda possimus eum amet accusamus cum laudantium dolorem. Tempora, facere corrupti.
-            </p>
 
+
+        <section class="page about-me">
+            <div class="about-wrapper">
+                <div class="about-left">
+                    <div class="page-title">
+                        <img src="src/star.svg" alt="star-flare">
+                        <h2>ABOUT ME</h2>
+                    </div>
+                    <p>
+                        I work at the
+                        <a href="https://genius.com/Arctic-monkeys-tranquility-base-hotel-and-casino-lyrics">Tranquility
+                            Base Hotel &amp; Casino</a>,
+                        where every shift starts with
+                        <a href="https://genius.com/Arctic-monkeys-opening-night-lyrics">Opening Night</a>
+                        energy, always wearing my
+                        <a href="https://genius.com/Arctic-monkeys-the-afternoons-hat-lyrics">Afternoon Hat</a>.
+                        I give every guest the
+                        <a href="https://genius.com/Arctic-monkeys-star-treatment-lyrics">Star Treatment</a>.
+                        Behind the desk I hear
+                        <a href="https://genius.com/Arctic-monkeys-golden-trunks-lyrics">Golden Trunks</a> swear the
+                        place is
+                        <a href="https://genius.com/Arctic-monkeys-science-fiction-lyrics">Science Fiction</a>,
+                        while <a href="https://genius.com/Arctic-monkeys-american-sports-lyrics">American Sports</a>
+                        blare from the lobby TV and
+                        <a href="https://genius.com/Arctic-monkeys-she-looks-like-fun-lyrics">She Looks Like Fun</a> is
+                        the only thing anyone
+                        hums in the
+                        <a href="https://genius.com/Arctic-monkeys-fright-lined-dining-room-lyrics">Fright Lined Dining
+                            Room</a>,
+                        where my
+                        <a href="https://genius.com/Arctic-monkeys-evil-twin-lyrics">Evil Twin</a>
+                        works.
+                        <br><br>
+                        When the
+                        <a href="https://genius.com/Arctic-monkeys-despair-in-the-depature-lounge-lyrics">Lounge</a>
+                        gets
+                        <a href="https://genius.com/Arctic-monkeys-i-havent-got-my-strange-lyrics">Strange</a>
+                        , I pick up the
+                        <a href="https://genius.com/Arctic-monkeys-batphone-lyrics">Batphone</a>,
+                        and someone mutters
+                        <a href="https://genius.com/Arctic-monkeys-fake-tales-of-san-francisco-lyrics">Fake Tales of San
+                            Francisco</a>,
+                        is it
+                        <a href="https://genius.com/Arctic-monkeys-too-much-to-ask-lyrics">Too Much To Ask</a>
+                        from a
+                        <a href="https://genius.com/Arctic-monkeys-cigarette-smoker-fiona-lyrics">Cigarette Smoker</a>.
+                        We got
+                        <a href="https://genius.com/Arctic-monkeys-four-out-of-five-lyrics">Four Out of Five</a> stars
+                        on the review site, I tell them, and
+                        <a href="https://genius.com/Arctic-monkeys-one-point-perspective-lyrics">One Point
+                            Perspective</a> on the guest list.
+                        I tell <a href="https://genius.com/Arctic-monkeys-mr-schwartz-lyrics">Mr Schwartz</a>
+                        <a href="https://genius.com/Arctic-monkeys-hello-you-lyrics">Hello You</a>, give
+                        <a href="https://genius.com/Arctic-monkeys-sculptures-of-anything-goes-lyrics">Sculptures of
+                            Anything Goes</a> a wide berth and
+                        <a href="https://genius.com/Arctic-monkeys-jet-skis-on-the-moat-lyrics">Jet Skis on the Moat</a>
+                        a wider one, admit
+                        <a href="https://genius.com/Arctic-monkeys-i-aint-quite-where-i-think-i-am-lyrics">I Ain't Quite
+                            Where I Think I Am</a>,
+                        and clock out with <a href="https://genius.com/Arctic-monkeys-perfect-sense-lyrics">Perfect
+                            Sense</a>
+                        <a href="https://genius.com/Arctic-monkeys-anyways-lyrics">Anyways</a>.
+                    </p>
+                </div>
+                <div class="about-right">
+                    <img src="src/moon-hotel.png" alt="Tranquility Base Hotel & Casino">
+                </div>
+            </div>
         </section>
-        <section class="page exp">
+        
+        <section class="page exp" id="experience">
             <div class="page-title">
                 <img src="src/star.svg" alt="star-flare">
                 <h2>WORK EXPERIENCE</h2>
@@ -51,38 +126,103 @@
                 <div class="exp-left">
                     <div class="exp-left-title">
                         <h3>Receptionist</h3>
-                        <h4>Tranquility Base Hotel & Casino</h4>
-                        <span>Moon 2018 - Present</span>
+                        <h4>TRANQUILITY BASE HOTEL & CASINO</h4>
+                        <span>Moon · <a href="">2013</a> to Present</span>
                     </div>
-                    <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Amet possimus voluptatum accusantium quae accusamus voluptas voluptate! Sit veritatis eos commodi natus magnam, dolor maxime impedit distinctio porro molestiae et accusamus!</p>
-                  
-
-                    
+                    <p>
+                        Provide exceptional guest service from
+                        <a href="https://genius.com/Arctic-monkeys-fireside-lyrics">Fireside</a>
+                        chats to
+                        <a href="https://genius.com/Arctic-monkeys-the-car-lyrics">The Car</a>
+                        rides(if you are
+                        <a href="https://genius.com/Arctic-monkeys-one-for-the-road-lyrics">One For The Road</a>),
+                        manage inquiries behind the
+                        <a href="https://genius.com/Arctic-monkeys-secret-door-lyrics">Secret Door</a>, coordinate
+                        bookings for
+                        <a href="https://genius.com/Arctic-monkeys-no-1-party-anthem-lyrics">No. 1 Party Anthem</a>
+                        nights and
+                        <a href="https://genius.com/Arctic-monkeys-body-paint-lyrics">Body Paint</a>
+                        parties, and uphold the
+                        <a
+                            href="https://genius.com/Arctic-monkeys-whyd-you-only-call-me-when-youre-high-lyrics">High</a>
+                        standards of
+                        <a href="https://genius.com/Arctic-monkeys-tranquility-base-hotel-and-casino-lyrics">Tranquility
+                            Base</a>.
+                        When a guest asks
+                        <a href="https://genius.com/Arctic-monkeys-r-u-mine-lyrics">R U Mine?</a>, the answer is always
+                        <a
+                            href="https://genius.com/Arctic-monkeys-you-probably-couldnt-see-for-the-lights-but-you-were-staring-straight-at-me-lyrics">You
+                            Probably Couldn't See For The Lights But You Were Staring Straight At Me</a>,
+                        at least since
+                        <a href="https://genius.com/Arctic-monkeys-2013-lyrics">2013</a>.
+                    </p>
                 </div>
                 <div class="exp-right">
                     <ul class="section-list">
-                        <li><img src="src/star.svg" alt="star-flare-list-item"> Guest relatiaaaons</li>
+        
                         <li><img src="src/star.svg" alt="star-flare-list-item"> Guest relations</li>
-                        <li><img src="src/star.svg" alt="star-flare-list-item"> Guest relations</li>
-                        <li><img src="src/star.svg" alt="star-flare-list-item"> Guest relations</li>
+                        <li><img src="src/star.svg" alt="star-flare-list-item"> Reservation management</li>
+                        <li><img src="src/star.svg" alt="star-flare-list-item"> Front desk operations</li>
+                        <li><img src="src/star.svg" alt="star-flare-list-item"> Problem solving</li>
                     </ul>
                 </div>
             </div>
-
         </section>
-        <section class="page skills">
-            <ul class="section-list">
-                <li><img src="src/star.svg" alt="star-flare-list-item"> Guest relatioaaans</li>
-                <li><img src="src/star.svg" alt="star-flare-list-item"> Guest relations</li>
-                <li><img src="src/star.svg" alt="star-flare-list-item"> Guest relations</li>
-                <li><img src="src/star.svg" alt="star-flare-list-item"> Guest relations</li>
-            </ul>
-        </section>
-        <section class="page contact">
-            
+        
+        <section class="page skills" id="skills">
+            <div class="skills-wrapper">
+                <div class="skills-left">
+                    <div class="page-title">
+                        <img src="src/star.svg" alt="star-flare">
+                        <h2>SKILLS</h2>
+                    </div>
+                    <ul class="section-list">
+                        <li><img src="src/star.svg" alt="star-flare-list-item"> <a href="">Joining the Dots</a></li>
+                        <li><img src="src/star.svg" alt="star-flare-list-item"> Dih</li>
+
+                    </ul>
+                </div>
+                <div class="skills-right">
+                    <img src="src/chair.png" alt="poc">
+                </div>
+        
+            </div>
         </section>
 
-
+        <section class="page contact" id="contact">
+            <div class="contact-wrapper">
+                <div class="contact-left">
+                    <div class="page-title">
+                        <img src="src/star.svg" alt="star-flare">
+                        <h2>CONTACT</h2>
+                    </div>
+                    <ul class="section-list">
+                        <li class="fun-list-item"><img src="src/mail.svg" alt="mail-list-item" class="mail-bird"> mark@thecornerstone.com</li>
+                        <li class="fun-list-item"><img src="src/phone.svg" alt="phone-list-item" class="number-phone">070-609 22 18</li>
+                        <li class="fun-list-item"><img src="src/location.svg" alt="location-list-item" class="location-pin">Tranquility Base Hotel & Casino, Moon</li>
+        
+                    </ul>
+                </div>
+                <div class="contact-right">
+                    <img src="src/moon-view.png" alt="Mark">
+        
+        
+                </div>
+            </div>
+        </section>
+    
     </main>
+    
+    <footer>
+        <div class="line"></div>
+        <img src="src/star.svg" alt="star-flare">
+    
+        <div class="line"></div>
+        <h3>TRANQUILITY BASE HOTEL & CASINO</h3>
+    </footer>
+
+
+<script src="main.js"></script>
 </body>
+
 </html>

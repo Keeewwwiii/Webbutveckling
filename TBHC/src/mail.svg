@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 16 16">
+  <defs>
+    <style>
+      .cls-1{fill:#ffffff}
+      .cls-2{fill:none;stroke:#d9ab5c;stroke-miterlimit:10}
+      .cls-3{fill:none;stroke:#d9ab5c;stroke-width:2;stroke-miterlimit:3}
+    </style>
+    <clipPath id="clip-path-1">
+      <path d="M13.783 4.753 L10.824 4.886 L11.456 7.327 Z"/>
+    </clipPath>
+  </defs>
+  <title>mail</title>
+  <g id="Layer_1" data-name="Layer 1">
+    <g>
+      <g>
+        <g>
+          <path d="M5.492 5.605" class="cls-1"/>
+          <path d="M2.642 4.197 L6.94 6.406 L7.771 4.197 L9.596 3.811 L10.346 4.562 L10.863 5.079 L10.975 7.157 L9.596 10.779 L6.687 12.189 L2.35 11.556 L4.306 9.525 L2.764 8.576 L2.217 6.406 Z" class="cls-2"/>
+          <g>
+            <path d="M13.783 4.753 L10.824 4.886 L11.456 7.327 Z" class="cls-3" clip-path="url(#clip-path-1)"/>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
