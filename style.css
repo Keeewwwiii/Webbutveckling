@@ -50,22 +50,30 @@ body{
     flex-direction: column;
 
     background-color: var(--card-color);
-    max-height: 450px;
+    max-height: 500px;
+    max-width: 400px;
     min-width: 290px;
     
     flex-basis: 0;
     border-radius: 15px;
+    
     border: #ffffff0d 1px solid;
     transition: .2s all;
 }
 .card:hover{
-    border: #ffffff24 1px solid;
+    outline: #ffffff24 1px solid;
 }
 .card-top{
     background-color: #aaa;
     height: 150px;
     width: 100%;
     border-radius: 15px 15px 0 0 ;
+
+    overflow: hidden;
+}
+.card-top img {
+    width: 100%;
+    aspect-ratio: 600/400;
 }
 .card-bottom{
     display: flex;
