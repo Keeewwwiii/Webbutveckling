@@ -1,5 +1,4 @@
 @import url('https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400..900;1,6..96,400..900&display=swap');
-
 @font-face {
     font-family: "Vox Light";
     src: url("src/Vox-Light-Exfont4ffe.otf");
@@ -114,7 +113,7 @@ header{
     position: sticky;
     top: 0;
   
-    opacity: 0.6;
+
     padding: 30px;
 }
 header>nav{
