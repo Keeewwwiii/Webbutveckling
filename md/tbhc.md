@@ -24,5 +24,5 @@ Musikvideor:
 
 - [X] Validator.nu: 0 röda fel
 - [X] WAVE: 0 errors, landmärkena ser rätt ut
-- [ ] Slow 3G: sidan är användbar, texten syns direkt
+- [X] Slow 3G: sidan är användbar, texten syns direkt
 - [X] Mobilvy: sidofältet staplar sig, inget skjuter utanför skärmen
