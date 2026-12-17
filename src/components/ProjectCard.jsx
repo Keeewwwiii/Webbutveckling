@@ -1,21 +1,19 @@
 import styles from './ProjectCard.module.css'
-
-function ProjectCard({ title, tags, description, path, image }){
+import { Fragment } from 'react'
+function ProjectCard({ title, tags, description, path, cover }){
     return(
         <div className={styles.card}>
             <div className={styles.cardTop}>
-                <img src={image} alt={title} className={styles.cardImage} />
+                <img src={cover} alt={title} className={styles.cardImage} />
             </div>
             <div className={styles.cardBottom}>
                 <div className={styles.cardHeader}>
                     <span>
-                    {tags.map((tag, index) =>(
-                        <>{tag}
-                        {
-                            index < tags.length-1 ? <div  className={styles.dot}></div> : <></>  
-                        }
-                        </>
-                         
+                    {tags.map((tag, index) => (
+                        <Fragment key={tag}>
+                            {tag}
+                            {index < tags.length - 1 && <div className={styles.dot}></div>}
+                        </Fragment>
                     ))}
                     </span>
                     <h2>{title}</h2>

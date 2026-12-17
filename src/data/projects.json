@@ -2,8 +2,33 @@
     "gutenberg": {
         "title": "Gutenberg Odyssey",
         "description": "Lorem, ipsum dolor sit amet consectetur adipisicing elit. Repellendus aperiam earum ducimus velit, hic iure soluta saepe, eaque explicabo, ipsum et voluptatum. Qui quaerat labore eius, non laborum atque facilis.",
-        
-        "link": "./public/src"
+        "tags": ["Vanilla", "JS"],
+        "link": "./public/src",
+        "cover": "./public/src/assets/gutenberg.png"
+    
+    },
+    "cv": {
+        "title": "Fiktivt CV",
+        "description": "Lorem, ipsum dolor sit amet consectetur adipisicing elit. Repellendus aperiam earum ducimus velit, hic iure soluta saepe, eaque explicabo, ipsum et voluptatum. Qui quaerat labore eius, non laborum atque facilis.",
+        "tags": ["Vanilla", "JS", "AnimeJS"],
+        "link": "./public/src",
+        "cover": "./public/src/assets/cv.png"
+    
+    },
+    "cv-extra": {
+        "title": "CV Extra",
+        "description": "Lorem, ipsum dolor sit amet consectetur adipisicing elit. Repellendus aperiam earum ducimus velit, hic iure soluta saepe, eaque explicabo, ipsum et voluptatum. Qui quaerat labore eius, non laborum atque facilis.",
+        "tags": ["Vanilla"],
+        "link": "./public/src",
+        "cover": "./public/src/assets/cv-extra.png"
+    
+    },
+    "flexbox": {
+        "title": "Flexbox",
+        "description": "Lorem, ipsum dolor sit amet consectetur adipisicing elit. Repellendus aperiam earum ducimus velit, hic iure soluta saepe, eaque explicabo, ipsum et voluptatum. Qui quaerat labore eius, non laborum atque facilis.",
+        "tags": ["Vanilla"],
+        "link": "./public/src",
+        "cover": "./public/src/assets/flexbox.png"
     
     }
 }
