@@ -1,9 +1,5 @@
 @import url('https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400..900;1,6..96,400..900&display=swap');
 
-@font-face {
-    font-family: "Vox Light";
-    src: url("src/Vox-Light-Exfont4ffe.otf");
-}
 
 :root{
     --background: #130f0b;
@@ -14,9 +10,6 @@
 
     --color1: #665333;
   
-
-
-    --og-title-font: "Tranquility Base Hotel & Casino", "Vox Light", -system-ui, sans-serif;
     
     --title-font: "Bodoni Moda", -system-ui,  sans-serif;
     --text-font : serif;
@@ -488,4 +481,83 @@ footer h3{
     
 }
 
+/*Print*/
+@media print{
+    .about-left, .exp-left, .about-left p{
+        max-width: none;
+    }
+    .main{
+        min-height: 0;
+    }
+    .no-print, header{
+        display: none !important;
+    }
+    .contact {
+        position: absolute;
+        top: 0;
+        left: 600px;
+    }
+}
 
+
+/*mobile*/
+@media (max-width:580px) {
+    header ul{
+        display: none;
+    }
+}
+@media (max-width: 768px){
+    :root{
+        --gutter: 20px; 
+
+
+    }
+
+    header{
+        padding: var(--gutter);
+    }
+    header .blur-bg{
+        inset: calc(-1 * var(--gutter));
+    }
+    
+    header .logo{
+        min-width: 0;
+    }
+    .page{
+        box-sizing: border-box;
+        padding: var(--space-l) var(--gutter) 0;
+    }
+
+    .main .main-image{
+        flex-basis: 100%;
+        min-width: 0;
+    }
+
+    .exp-right{
+        flex-basis: 100%;
+        min-width: 0;
+        height: auto;
+    }
+    .exp-right ul{
+        list-style: none;
+        min-width: 0;
+        gap: var(--space-s);
+    }
+    .exp-right li{
+        flex: none;
+        flex-wrap: wrap;
+
+        gap: var(--space-2xs);
+        margin-left: 0;
+        padding-bottom: 0;
+    }
+
+    .exp-right img{
+        max-width: 100%;
+        height: auto;
+    }
+
+    footer{
+        padding: var(--space-m) var(--gutter);
+    }
+}

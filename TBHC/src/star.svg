@@ -1,10 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
-  <path
-    d="M50 0
-       C55 35 65 45 100 50
-       C65 55 55 65 50 100
-       C45 65 35 55 0 50
-       C35 45 45 35 50 0 Z"
-    fill="#F5C542"
-  />
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="100" height="100" viewBox="0 0 100 100">
+  <title>star.svg</title>
+  <g id="Layer_1" data-name="Layer 1">
+    <path d="M50 0 C55 35 65 45 100 50 C65 55 55 65 50 100 C45 65 35 55 0 50 C35 45 45 35 50 0 Z" fill="#d9ab5c"/>
+  </g>
 </svg>
