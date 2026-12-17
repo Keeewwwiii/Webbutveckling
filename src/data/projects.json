@@ -8,7 +8,7 @@
     
     },
     "cv": {
-        "title": "Fiktivt CV",
+        "title": "Fiktivt CVs",
         "description": "Lorem, ipsum dolor sit amet consectetur adipisicing elit. Repellendus aperiam earum ducimus velit, hic iure soluta saepe, eaque explicabo, ipsum et voluptatum. Qui quaerat labore eius, non laborum atque facilis.",
         "tags": ["Vanilla", "JS", "AnimeJS"],
         "link": "./public/src",
