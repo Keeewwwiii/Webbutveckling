@@ -1,0 +1,85 @@
+
+.dot{
+    display: flex;
+    align-items: center;
+    place-content: center;
+    height: .7rem;
+    position: relative;
+}
+.dot::before{
+    position: absolute;
+    content: "";
+    background-color: var(--text-muted);
+    height: 3px;
+    width: 3px;
+    transform: translateY(4px);
+    border-radius: 50%;
+}
+
+
+
+.card{
+   
+    display: flex;
+    flex-direction: column;
+
+    background-color: var(--surface);
+    height: 500px;
+    
+    
+   
+    border-radius: var(--radius-lg);
+    
+    border: #ffffff0d 1px solid;
+    transition: .2s all;
+}
+.card:hover{
+    border: #ffffff24 1px solid;
+}
+.cardTop{
+    background-color: var(--surface-rasied);
+    height: 150px;
+    width: 100%;
+    border-radius: var(--radius-lg) var(--radius-lg) 0 0 ;
+
+    overflow: hidden;
+}
+
+.cardBottom{
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    padding: var(--space-5);
+  
+    flex:1;
+    
+}
+.cardBottom h2{
+    color: var(--text);
+}
+.cardBottom p{
+    color: var(--text-muted);
+}
+.cardBottom .cardHeader span{
+    font-style: italic;
+    font-size: var(--text-sm);
+    display: flex;
+    gap: var(--space-3);
+    color: var(--text-muted);
+}
+
+
+.viewButton{
+    width: 100%;
+    padding: var(--space-3);
+    background-color: var(--accent-color);
+    color: var(--accent-on);
+    border-radius: var(--radius-sm);
+    border: none;
+}
+.viewButton:hover{
+    background-color: var(--accent-hover);
+}
+.viewButton:active{
+    background-color: var(--accent-active);
+}

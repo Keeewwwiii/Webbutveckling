@@ -1,0 +1,6 @@
+.projectGrid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(330px, 1fr));
+    gap: var(--space-5);
+    padding: var(--space-5);
+}
