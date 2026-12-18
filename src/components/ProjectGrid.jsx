@@ -1,4 +1,4 @@
-import styles from './ProjectGrid.module.css'
+import styles from './css/ProjectGrid.module.css'
 import ProjectCard from './ProjectCard'
 
 function ProjectGrid({projects}) {
@@ -11,9 +11,9 @@ function ProjectGrid({projects}) {
                     <ProjectCard
                         key={id}
                         title={p["title"]}
-                        tags={p["tags"]}
+                        tags={p["visual-tags"]}
                         description={p["description"]}
-                        path={p["path"]}
+                        link={p["link"]}
                         cover={p["cover"]}
                     />
                 ))

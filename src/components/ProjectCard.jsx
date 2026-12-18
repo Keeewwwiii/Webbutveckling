@@ -1,6 +1,6 @@
-import styles from './ProjectCard.module.css'
+import styles from './css/ProjectCard.module.css'
 import { Fragment } from 'react'
-function ProjectCard({ title, tags, description, path, cover }){
+function ProjectCard({ title, tags, description, link, cover }){
     return(
         <div className={styles.card}>
             <div className={styles.cardTop}>
@@ -20,9 +20,9 @@ function ProjectCard({ title, tags, description, path, cover }){
                 </div>
                 
                 <p>{description}</p>
-                <button className={styles.viewButton} onClick={() => window.location.href = path}>
+                <a className={styles.viewButton} href={import.meta.env.BASE_URL + link}>
                     View Project
-                </button>
+                </a>
             </div>
         </div>
     );

@@ -1,16 +1,21 @@
-# React + Vite
+# Webbutveckling
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+En samling av anteckningar, övningar och projekt inom kursen Webbutveckling 1.
 
-Currently, two official plugins are available:
+GitHub Pages fungerar som en central samlingsplats för kursens olika projekt och övningar. Här finns samtliga projekt samlade med tillhörande länkar, vilket gör det enkelt att navigera mellan dem.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+---
 
-## React Compiler
+## Copyright & License
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+All images and icons in this repository were created by me, with the exception of brand icons, which are my own interpretations of the respective brands' existing logos.
 
-## Expanding the ESLint configuration
+My original work is licensed under the **Creative Commons Attribution-NonCommercial 4.0 International (CC BY-NC 4.0)** license.
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+You are free to share, copy, redistribute, and adapt my work, provided that:
+
+- Appropriate credit is given to me as the original creator.
+- A link to the license is provided.
+- The material is not used for commercial purposes.
+
+Read the full license: https://creativecommons.org/licenses/by-nc/4.0/

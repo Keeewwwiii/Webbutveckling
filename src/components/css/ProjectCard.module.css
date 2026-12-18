@@ -30,11 +30,11 @@
    
     border-radius: var(--radius-lg);
     
-    border: #ffffff0d 1px solid;
+    border: var(--border) 1px solid;
     transition: .2s all;
 }
 .card:hover{
-    border: #ffffff24 1px solid;
+    border: var(--border-strong) 1px solid;
 }
 .cardTop{
     background-color: var(--surface-rasied);
@@ -43,6 +43,11 @@
     border-radius: var(--radius-lg) var(--radius-lg) 0 0 ;
 
     overflow: hidden;
+}
+.cardTop img{
+    width: 100%;
+    object-fit: contain;
+    
 }
 
 .cardBottom{
@@ -76,6 +81,10 @@
     color: var(--accent-on);
     border-radius: var(--radius-sm);
     border: none;
+  
+    text-decoration: none;
+    
+    text-align: center;
 }
 .viewButton:hover{
     background-color: var(--accent-hover);

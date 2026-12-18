@@ -2,33 +2,36 @@
     "gutenberg": {
         "title": "Gutenberg Odyssey",
         "description": "Lorem, ipsum dolor sit amet consectetur adipisicing elit. Repellendus aperiam earum ducimus velit, hic iure soluta saepe, eaque explicabo, ipsum et voluptatum. Qui quaerat labore eius, non laborum atque facilis.",
-        "tags": ["Vanilla", "JS"],
-        "link": "./public/src",
-        "cover": "./public/src/assets/gutenberg.png"
+        "visual-tags": ["Vanilla", "JS"],
+        "tags": ["html", "css", "js","assignment"],
+        "link": "projects/gutenberg/index.html",
+        "cover": "src/covers/gutenberg.webp"
     
     },
     "cv": {
         "title": "Fiktivt CVs",
         "description": "Lorem, ipsum dolor sit amet consectetur adipisicing elit. Repellendus aperiam earum ducimus velit, hic iure soluta saepe, eaque explicabo, ipsum et voluptatum. Qui quaerat labore eius, non laborum atque facilis.",
-        "tags": ["Vanilla", "JS", "AnimeJS"],
-        "link": "./public/src",
-        "cover": "./public/src/assets/cv.png"
+        "visual-tags": ["Vanilla", "JS", "Anime.js"],
+        "tags": ["html", "css", "JS","Assignment", "Anime.js"],
+        "link": "projects/fiktivt-cv/index.html",
+        "cover": "src/covers/cv.webp"
     
     },
     "cv-extra": {
         "title": "CV Extra",
         "description": "Lorem, ipsum dolor sit amet consectetur adipisicing elit. Repellendus aperiam earum ducimus velit, hic iure soluta saepe, eaque explicabo, ipsum et voluptatum. Qui quaerat labore eius, non laborum atque facilis.",
-        "tags": ["Vanilla"],
-        "link": "./public/src",
-        "cover": "./public/src/assets/cv-extra.png"
+        "visual-tags": ["Vanilla"],
+        "tags": ["html", "css", "exercise"],
+        "link": "projects/cv-extra/index.html",
+        "cover": "src/covers/cv.webp"
     
     },
     "flexbox": {
         "title": "Flexbox",
         "description": "Lorem, ipsum dolor sit amet consectetur adipisicing elit. Repellendus aperiam earum ducimus velit, hic iure soluta saepe, eaque explicabo, ipsum et voluptatum. Qui quaerat labore eius, non laborum atque facilis.",
-        "tags": ["Vanilla"],
-        "link": "./public/src",
-        "cover": "./public/src/assets/flexbox.png"
+        "visual-tags": ["Vanilla"],
+        "link": "projects/flexbox-galleri/index.html",
+        "cover": "src/covers/flexbox.webp"
     
     }
 }
