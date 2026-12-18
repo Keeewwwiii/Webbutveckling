@@ -25,7 +25,7 @@
 
 	/* Shadows */
 	--shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.06);
-	--shadow-md: 0 6px 20px rgba(0, 0, 0, 0.08);
+	--shadow-md: 0 6px 20px rgba(0, 0, 0, 0.3);
 
 	/* Radius */
 	--radius-sm: 6px;
@@ -63,12 +63,7 @@
 /* Dark mode: follows system unless overridden */
 @media (prefers-color-scheme: dark) {
 	:root:not([data-theme="light"]) {
-		--accent-color: #3d95ff; 
-		--accent-hover: #66adff;
-		--accent-active: #8cc0ff;
-		--accent-tint: #12243d;
-		--accent-on: #ffffff;
-		--accent-text: #66adff;
+		
 
 		--bg: #0f0f10;
 		--surface: #1a1a1c;
@@ -89,13 +84,7 @@
 
 /* Manual toggle: <html data-theme="dark"> */
 :root[data-theme="dark"] {
-	--accent-color: #3d95ff;
-	--accent-hover: #66adff;
-	--accent-active: #8cc0ff;
-	--accent-tint: #12243d;
-	--accent-on: #ffffff;
-	--accent-text: #66adff;
-
+	
 	--bg: #0f0f10;
 	--surface: #1a1a1c;
 	--surface-raised: #232326;

@@ -83,7 +83,7 @@
     border: none;
   
     text-decoration: none;
-    
+    transition: all var(--transition);
     text-align: center;
 }
 .viewButton:hover{

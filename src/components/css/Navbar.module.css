@@ -17,34 +17,6 @@
 .logo{
     height: var(--space-6);
 }
-.searchBar{
-    
-    background-color: var(--surface-raised);
-    border-radius: var(--radius-md);
-    display: flex;
-    width: 95%;
-    max-width: 500px;
-    place-content: center;
-    align-items: center;
-}
-.searchField{
-    flex: 1;
-    background-color: transparent;
-    border: none;
-    color: var(--text);
-    outline: none;
-    padding: var(--space-3);
-}
-
-.searchShortcut{
-    
-    font-family: var(--font-mono);
-    background-color: var(--surface);
-    padding: var(--space-1) var(--space-3);
-    margin-right: var(--space-2);
-    color: var(--text);
-    border-radius: var(--radius-sm);
-}
 
 .themeToggle {
     display: flex;

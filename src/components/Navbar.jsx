@@ -1,4 +1,6 @@
 import { useEffect, useState } from 'react'
+import SearchBar from "./SearchBar"
+
 import styles from './css/Navbar.module.css'
 
 function Navbar() {
@@ -28,10 +30,7 @@ function Navbar() {
             <a href="/Webbutveckling/"><img className={styles.logo} src="favicon.svg" alt="Webbutveckling Logo" /></a>
             
             
-            <div className={styles.searchBar}>
-                <input className={styles.searchField} type="text" placeholder="Search anything..."/>
-                <span className={styles.searchShortcut}>Ctrl + K</span>
-            </div>
+            <SearchBar/>
             <button
                 type="button"
                 className={styles.themeToggle}
