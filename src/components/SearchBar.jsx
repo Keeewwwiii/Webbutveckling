@@ -11,11 +11,11 @@ function SearchBar() {
             <div className={styles.searchResults}>
                 <h4>Search results for <span>Hello</span></h4>
                 <ul>
-                    <SearchResult/>
-                    <SearchResult/>
-                    <SearchResult/>
-                    <SearchResult/>
-                    
+                    <SearchResult strenght={0} hint="hello"/>
+                    <SearchResult strenght={1} hint="hell"/>
+                    <SearchResult strenght={1} hint="hellig"/>
+                    <SearchResult strenght={2} hint="he"/>
+
                 </ul>
             </div>
 

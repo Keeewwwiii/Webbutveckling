@@ -38,6 +38,6 @@
     outline-color: var(--strength-medium);
 }
 .weak{
-    background-color: var(--strength-strong);
-    outline-color: var(--strength-medium);
+    background-color: var(--strength-weak);
+    outline-color: var(--strength-weak);
 }
